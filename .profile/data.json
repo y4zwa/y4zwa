@@ -1,6 +1,6 @@
 {
- "key": "ce6b3afb",
- "stars": 3,
+ "key": "995c979b",
+ "stars": 4,
  "contributions": 110,
  "repos": 4,
  "followers": 0,
@@ -134,7 +134,7 @@
    "url": "https://github.com/y4zwa/NekoClock",
    "text": "Animated pixel clock widget for Android. Material 3 settings, English/Russian UI, Android 8.0+.",
    "fork": false,
-   "stars": 2,
+   "stars": 3,
    "language": "Java",
    "topics": [
     "android",
