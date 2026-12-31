@@ -1,6 +1,6 @@
 {
- "key": "b0de17a3",
- "stars": 8,
+ "key": "c87fc3d3",
+ "stars": 7,
  "contributions": 112,
  "repos": 4,
  "followers": 0,
@@ -162,26 +162,6 @@
    ]
   },
   {
-   "name": "Nyampy",
-   "url": "https://github.com/y4zwa/Nyampy",
-   "text": "Mihomo based client with Material 3 EXPRESSIVE!!1!",
-   "fork": false,
-   "stars": 1,
-   "language": "Kotlin",
-   "topics": [
-    "amneziawg",
-    "android",
-    "clash-meta",
-    "cloudflare-warp",
-    "gomobile",
-    "hysteria2",
-    "jetpack-compose",
-    "kotlin",
-    "material-you",
-    "material3"
-   ]
-  },
-  {
    "name": "yanicloud",
    "url": "https://github.com/y4zwa/yanicloud",
    "text": "self-hosted cloud for a local server",
@@ -199,6 +179,26 @@
     "material-design",
     "nas",
     "privacy"
+   ]
+  },
+  {
+   "name": "Nyampy",
+   "url": "https://github.com/y4zwa/Nyampy",
+   "text": "Mihomo based client with Material 3 EXPRESSIVE!!1!",
+   "fork": false,
+   "stars": 0,
+   "language": "Kotlin",
+   "topics": [
+    "amneziawg",
+    "android",
+    "clash-meta",
+    "cloudflare-warp",
+    "gomobile",
+    "hysteria2",
+    "jetpack-compose",
+    "kotlin",
+    "material-you",
+    "material3"
    ]
   },
   {
